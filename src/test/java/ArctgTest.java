@@ -29,6 +29,6 @@ public class ArctgTest {
     @ParameterizedTest
     @MethodSource("genTestValues")
     public void givenValue_whenCalcAngle_thenReturnAngle(Double input, Double expected) {
-        assertEquals(arctg.arctg(input), expected);
+        assertEquals(expected, arctg.arctg(input));
     }
 }
