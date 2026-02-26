@@ -14,14 +14,14 @@ public class ArctgTest {
     private static Stream<Arguments> genTestValues() {
         return Stream.of(
                 Arguments.of(0.0, 0.0),
-                Arguments.of(Math.pow(3d, -0.5), Math.PI / 6d),
-                Arguments.of(1d, Math.PI / 4d),
-                Arguments.of(Math.pow(3d, 0.5), Math.PI / 3d),
-                Arguments.of(-Math.pow(3d, -0.5), -Math.PI / 6d),
-                Arguments.of(-1d, -Math.PI / 4d),
-                Arguments.of(-Math.pow(3d, 0.5), -Math.PI / 3d),
-                Arguments.of(Double.POSITIVE_INFINITY, Math.PI / 2d),
-                Arguments.of(Double.NEGATIVE_INFINITY, -Math.PI / 2d),
+                Arguments.of(Math.pow(3.0, -0.5), Math.PI / 6.0),
+                Arguments.of(1.0, Math.PI / 4.0),
+                Arguments.of(Math.pow(3.0, 0.5), Math.PI / 3.0),
+                Arguments.of(-Math.pow(3.0, -0.5), -Math.PI / 6.0),
+                Arguments.of(-1.0, -Math.PI / 4.0),
+                Arguments.of(-Math.pow(3.0, 0.5), -Math.PI / 3.0),
+                Arguments.of(Double.POSITIVE_INFINITY, Math.PI / 2.0),
+                Arguments.of(Double.NEGATIVE_INFINITY, -Math.PI / 2.0),
                 Arguments.of(Double.NaN, Double.NaN),
                 Arguments.of(null, null));
     }
