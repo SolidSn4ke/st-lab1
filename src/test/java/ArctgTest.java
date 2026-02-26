@@ -1,17 +1,24 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import org.junit.jupiter.api.Test;
+import java.util.stream.Stream;
 
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.MethodSource;
 import itmo.st.lab1.task1.Arctg;
 
 public class ArctgTest {
 
     Arctg arctg = new Arctg();
 
-    @Test
-    public void givenZeroValue_whenCalcAngle_thenReturnZeroAngle() {
-        Double actualValue = arctg.arctg(0.0);
-        Double expectedValue = 0.0;
-        assertEquals(expectedValue, actualValue);
+    private static Stream<Arguments> genTestValues() {
+        return Stream.of(
+                Arguments.of(0.0, 0.0));
+    }
+
+    @ParameterizedTest
+    @MethodSource("genTestValues")
+    public void givenValue_whenCalcAngle_thenReturnAngle(Double input, Double expected) {
+        assertEquals(arctg.arctg(input), expected);
     }
 }
