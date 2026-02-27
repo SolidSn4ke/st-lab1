@@ -1,6 +1,5 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
-
 import org.junit.jupiter.api.Test;
 
 import itmo.st.lab1.task3.state.CharacterState;
@@ -10,7 +9,7 @@ import itmo.st.lab1.task3.state.ThingState;
 import itmo.st.lab1.task3.things.Planet;
 import itmo.st.lab1.task3.things.items.furniture.ArmChair;
 import itmo.st.lab1.task3.exception.CanNotSkreamOnSelfException;
-import itmo.st.lab1.task3.living.Character;;
+import itmo.st.lab1.task3.living.Character;
 
 public class ModelTest {
 
